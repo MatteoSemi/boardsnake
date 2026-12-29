@@ -1,0 +1,21 @@
+{
+  "name": "boardsnake",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build --base ./ && node cache.js",
+    "preview": "vite preview",
+    "test": "node --test tests/*.ts",
+    "typecheck": "tsc",
+    "lint": "prettier --check src tests",
+    "browser": "python3 tests/browser.py"
+  },
+  "devDependencies": {
+    "@types/web-bluetooth": "0.0.22",
+    "lucide": "1.96.0",
+    "prettier": "3.10.3",
+    "typescript": "5.9.3",
+    "vite": "7.3.5"
+  }
+}

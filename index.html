@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#101718" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./192.png" />
+    <title>BoardSnake</title>
+  </head>
+  <body>
+    <main>
+      <header>
+        <strong>snake<span>.</span></strong
+        ><button id="settings" aria-label="Settings"></button>
+      </header>
+      <section><b id="board"></b><button id="connect"></button></section>
+      <div id="score">0</div>
+      <div id="arena">
+        <svg id="field" role="img" aria-label="Game board"></svg>
+      </div>
+      <div id="hint" role="status"></div>
+      <footer>
+        <button id="restart" aria-label="Restart"></button
+        ><button id="play"></button><small id="best"></small>
+      </footer>
+    </main>
+    <dialog>
+      <header>
+        <b>Settings</b><button id="close" aria-label="Close settings"></button>
+      </header>
+      <div id="options"></div>
+      <details>
+        <summary>Calibration</summary>
+        <p>
+          Use an idle wall with permission. Never climb the game display. Check
+          orientation before playing.
+        </p>
+        <div id="cal"></div>
+      </details>
+      <details>
+        <summary>Diagnostics</summary>
+        <pre></pre>
+        <button id="copy">Copy details</button>
+      </details>
+      <button id="apply">Apply & restart</button>
+    </dialog>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
